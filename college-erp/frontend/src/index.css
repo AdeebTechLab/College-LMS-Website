@@ -2,20 +2,46 @@
 
 @theme {
   --color-primary: #000080;
-  --color-secondary: #6D8196;
-  --color-accent: #ADD8E6;
-  --color-background: #FFFAFA;
-  --color-surface: #FFFFFF;
+  --color-secondary: #6d8196;
+  --color-accent: #add8e6;
+  --color-background: #fffafa;
+  --color-surface: #ffffff;
   --color-ink: #16163f;
   --font-sans: "Public Sans", system-ui, sans-serif;
   --font-serif: "Source Serif 4", Georgia, serif;
 }
 
-body { background: var(--color-background); color: var(--color-ink); font-family: var(--font-sans); }
-h1, h2, h3 { font-family: var(--font-serif); color: var(--color-primary); }
-:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+body {
+  background: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  color: var(--color-primary);
+}
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
 
 @media print {
-  aside, header.sticky, .no-print { display: none !important; }
-  body { background: white; }
+  aside,
+  header.sticky,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none; /* old Edge/IE */
+  scrollbar-width: none; /* Firefox */
+  &::-webkit-scrollbar {
+    display: none;
+  } /* Chrome, Safari, new Edge */
 }
